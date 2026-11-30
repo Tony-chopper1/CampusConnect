@@ -1,0 +1,1744 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusConnect — Unified Smart Campus Portal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7a1e5cfb188b1673===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1D4ED8',
+        'primary-hover': '#1E40AF',
+        'primary-subtle': '#EFF6FF',
+        'primary-border': '#BFDBFE',
+        'on-primary': '#FFFFFF',
+        'border': '#CBD5E1',
+        'border-light': '#F1F5F9',
+        'border-focus': '#93C5FD',
+        'text-primary': '#0F172A',
+        'text-secondary': '#334155',
+        'text-muted': '#475569',
+        'success': '#15803D',
+        'success-subtle': '#F0FDF4',
+        'success-border': '#86EFAC',
+        'warning': '#B45309',
+        'warning-subtle': '#FFFBEB',
+        'warning-border': '#FDE68A',
+        'error': '#B91C1C',
+        'error-subtle': '#FEF2F2',
+        'error-border': '#FECACA',
+        'info': '#0369A1',
+        'info-subtle': '#F0F9FF',
+        'info-border': '#BAE6FD',
+        'light-background': '#F8FAFC',
+        'light-surface': '#FFFFFF',
+        'light-surface-raised': '#F8FAFC',
+        'light-on-surface': '#0F172A',
+        'light-on-background': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xxs': '4px',
+        'xs': '8px',
+        'sm': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'xxl': '48px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['26px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '-0.05px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'dropdown-open': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'dropdown-open': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'dropdown-open': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script>
+    tailwind.config = {
+      ...tailwind.config,
+      theme: {
+        ...tailwind.config.theme,
+        extend: {
+          ...tailwind.config.theme.extend,
+          colors: {
+            ...tailwind.config.theme.extend.colors,
+            'primary': '#0047AB',
+            'primary-hover': '#003B8E',
+            'primary-subtle': 'rgba(0, 71, 171, 0.22)',
+            'primary-border': 'rgba(0, 71, 171, 0.58)',
+            'on-primary': '#FFFFFF',
+            'border': '#2A2E37',
+            'border-light': '#20242C',
+            'border-focus': '#0047AB',
+            'text-primary': '#DDDBCB',
+            'text-secondary': '#C5C3B4',
+            'text-muted': '#B5B3A6',
+            'success': '#93C5FD',
+            'success-subtle': 'rgba(0, 71, 171, 0.26)',
+            'success-border': '#0047AB',
+            'warning': '#FDA4AF',
+            'warning-subtle': 'rgba(128, 0, 32, 0.28)',
+            'warning-border': 'rgba(128, 0, 32, 0.65)',
+            'error': '#FECDD3',
+            'error-subtle': 'rgba(128, 0, 32, 0.34)',
+            'error-border': '#800020',
+            'info': '#93C5FD',
+            'info-subtle': 'rgba(0, 71, 171, 0.26)',
+            'info-border': 'rgba(0, 71, 171, 0.60)',
+            'light-background': '#101217',
+            'light-surface': '#171920',
+            'light-surface-raised': '#20232C',
+            'light-on-surface': '#DDDBCB',
+            'light-on-background': '#DDDBCB',
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+      font-size: 20px;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* =========================================================
+       BLACK GLOSSY LIQUID (#0047AB, #800020, #DDDBCB)
+       ========================================================= */
+    @keyframes liquidShift {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+
+    .liquid-workspace-bg {
+      position: relative;
+      background-color: #050507;
+      background-image:
+        radial-gradient(circle at 86% 10%, rgba(0, 71, 171, 0.22) 0%, transparent 40%),
+        radial-gradient(circle at 18% 88%, rgba(56, 189, 248, 0.14) 0%, transparent 42%),
+        radial-gradient(circle at 52% 48%, rgba(124, 58, 237, 0.14) 0%, transparent 46%),
+        linear-gradient(135deg, #050507 0%, #0b0d14 48%, #06070c 100%);
+      background-size: 140% 140%;
+      animation: liquidShift 16s ease-in-out infinite;
+      overflow-x: hidden;
+    }
+
+    /* Cursor-reactive liquid flow layer */
+    #liquid-cursor-flow {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      --mx: 58%;
+      --my: 42%;
+      --mx2: 44%;
+      --my2: 58%;
+      background:
+        radial-gradient(520px circle at var(--mx) var(--my), rgba(56, 189, 248, 0.15) 0%, rgba(0, 71, 171, 0.14) 38%, transparent 70%),
+        radial-gradient(640px circle at var(--mx2) var(--my2), rgba(124, 58, 237, 0.14) 0%, rgba(0, 71, 171, 0.08) 42%, transparent 72%);
+      transition: opacity 300ms ease;
+    }
+
+    .liquid-glass {
+      background: linear-gradient(180deg, rgba(26, 29, 36, 0.96) 0%, rgba(16, 18, 23, 0.98) 100%);
+      border-color: rgba(221, 219, 203, 0.12);
+      box-shadow:
+        inset 0 1px 0 0 rgba(221, 219, 203, 0.14),
+        0 10px 28px -8px rgba(0, 0, 0, 0.78);
+    }
+
+    .liquid-topbar-dark {
+      background: linear-gradient(180deg, #0f1117 0%, #07080b 100%);
+      border-color: rgba(221, 219, 203, 0.10);
+      box-shadow: inset 0 -1px 0 0 rgba(221, 219, 203, 0.08);
+    }
+
+    /* 3D perspective & extruded glossy cards inside portal-main */
+    #portal-main {
+      perspective: 1200px;
+    }
+    #portal-main .bg-light-surface {
+      background: linear-gradient(165deg, rgba(32, 36, 46, 0.98) 0%, rgba(16, 18, 24, 0.99) 100%);
+      border-color: rgba(221, 219, 203, 0.14);
+      transform-style: preserve-3d;
+      will-change: transform;
+      box-shadow:
+        inset 0 1px 0 0 rgba(221, 219, 203, 0.18),
+        inset 0 -2px 0 0 rgba(0, 0, 0, 0.55),
+        0 4px 0 0 #090b10,
+        0 14px 28px -6px rgba(0, 0, 0, 0.82);
+      transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 240ms ease, border-color 200ms ease;
+    }
+    #portal-main .bg-light-surface:hover {
+      border-color: rgba(0, 71, 171, 0.72);
+      transform: perspective(900px) translateY(-4px) rotateX(1.2deg);
+      box-shadow:
+        inset 0 1px 0 0 rgba(221, 219, 203, 0.25),
+        inset 0 -2px 0 0 rgba(0, 0, 0, 0.60),
+        0 7px 0 0 #07152e,
+        0 22px 38px -8px rgba(0, 71, 171, 0.36);
+    }
+
+    /* 3D tactile depth on nested timetable rows, quick action tiles & sub-cards */
+    #portal-main .bg-light-background.border {
+      box-shadow:
+        inset 0 1px 0 0 rgba(221, 219, 203, 0.12),
+        0 3px 0 0 #080a0e,
+        0 6px 14px -4px rgba(0, 0, 0, 0.65);
+      transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 200ms ease, border-color 180ms ease;
+    }
+    #portal-main .bg-light-background.border:hover {
+      transform: translateY(-2px);
+      border-color: rgba(0, 71, 171, 0.55);
+      box-shadow:
+        inset 0 1px 0 0 rgba(221, 219, 203, 0.20),
+        0 5px 0 0 #091733,
+        0 10px 20px -4px rgba(0, 71, 171, 0.28);
+    }
+    #portal-main button.bg-light-background.border:active {
+      transform: translateY(1px);
+      box-shadow:
+        inset 0 1px 0 0 rgba(221, 219, 203, 0.10),
+        0 1px 0 0 #080a0e;
+    }
+
+    .liquid-card-lift:hover {
+      transform: perspective(900px) translateY(-5px) rotateX(1.5deg);
+    }
+
+    /* Glossy cobalt sheen on primary action buttons */
+    button.bg-primary,
+    .liquid-btn {
+      position: relative;
+      overflow: hidden;
+      transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 220ms ease, background-color 200ms ease;
+      box-shadow:
+        inset 0 1px 0 0 rgba(221, 219, 203, 0.35),
+        0 4px 14px -4px rgba(0, 71, 171, 0.50);
+    }
+    button.bg-primary:hover {
+      transform: translateY(-1px);
+      box-shadow:
+        inset 0 1px 0 0 rgba(221, 219, 203, 0.48),
+        0 8px 20px -4px rgba(0, 71, 171, 0.65);
+    }
+
+    input, select, textarea {
+      color-scheme: dark;
+    }
+
+    .text-primary {
+      color: #7EB6FF !important;
+    }
+  </style>
+</head>
+<body class="liquid-workspace-bg text-text-primary font-body antialiased min-h-screen">
+  <div id="liquid-cursor-flow" aria-hidden="true"></div>
+
+  <!-- Toast Notification -->
+  <div id="app-toast" class="hidden fixed bottom-lg right-lg z-50 flex items-center gap-sm liquid-glass border border-success-border text-text-primary px-md py-sm rounded-xl shadow-lg">
+    <span class="material-symbols-outlined text-success">check_circle</span>
+    <span id="app-toast-msg" class="text-body-md font-medium">Action completed</span>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- UNIFIED PORTAL SHELL (ADMIN / FACULTY / STUDENT)          -->
+  <!-- ========================================================= -->
+  <section id="portal-shell" class="relative z-10 min-h-screen flex flex-col">
+    <!-- Unified Top Role Bar for Seamless Multi-Portal Switching -->
+    <div class="liquid-topbar-dark text-text-primary px-lg py-xs flex flex-wrap items-center justify-between gap-sm border-b border-border">
+      <div class="flex items-center gap-sm">
+        <span class="material-symbols-outlined text-primary">hub</span>
+        <span class="text-label-md">CampusConnect Unified Workspace</span>
+        <span class="hidden sm:inline text-body-sm text-text-muted">·</span>
+        <span id="global-role-badge" class="hidden sm:inline-flex items-center px-xs py-xxs rounded-full bg-primary text-on-primary text-label-sm font-semibold">
+          Student Portal
+        </span>
+      </div>
+      <div class="flex items-center gap-xs">
+        <span class="text-body-sm text-text-muted mr-xxs hidden md:inline">Switch Portal:</span>
+        <button type="button" onclick="openPortal(&#39;student&#39;)" id="switch-btn-student" class="portal-switch-btn px-sm py-xxs rounded-md text-label-md transition-colors duration-state-change">
+          Student Portal
+        </button>
+        <button type="button" onclick="openPortal(&#39;faculty&#39;)" id="switch-btn-faculty" class="portal-switch-btn px-sm py-xxs rounded-md text-label-md transition-colors duration-state-change">
+          Faculty Portal
+        </button>
+        <button type="button" onclick="openPortal(&#39;admin&#39;)" id="switch-btn-admin" class="portal-switch-btn px-sm py-xxs rounded-md text-label-md transition-colors duration-state-change">
+          Admin Portal
+        </button>
+      </div>
+    </div>
+
+    <!-- Main App Container -->
+    <div class="flex-1 flex min-h-screen">
+      <!-- Dynamic Sidebar -->
+      <aside class="w-[260px] shrink-0 liquid-glass border-r border-border flex flex-col justify-between min-h-screen">
+        <div>
+          <!-- Brand Header -->
+          <div class="h-16 px-lg border-b border-border-light flex items-center gap-sm">
+            <div class="w-9 h-9 rounded-lg bg-primary text-on-primary flex items-center justify-center shadow-sm">
+              <span class="material-symbols-outlined">school</span>
+            </div>
+            <div>
+              <div class="font-headline text-title-md text-text-primary leading-tight">CampusConnect</div>
+              <div id="sidebar-suite-label" class="text-label-sm text-primary uppercase tracking-wider">ADMIN SUITE</div>
+            </div>
+          </div>
+
+          <!-- Dynamic Navigation Links -->
+          <nav id="sidebar-nav" class="p-md space-y-xxs"></nav>
+        </div>
+
+        <!-- Sidebar Profile Footer -->
+        <div class="p-md border-t border-border-light">
+          <div class="flex items-center gap-sm p-xs rounded-lg bg-light-background border border-border-light">
+            <div id="sidebar-avatar" class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center text-label-md shrink-0">
+              VR
+            </div>
+            <div class="min-w-0 flex-1">
+              <div id="sidebar-user-name" class="text-label-md text-text-primary truncate">Vikram Rao</div>
+              <div id="sidebar-user-sub" class="text-body-sm text-text-muted truncate">System Admin</div>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Workspace Column -->
+      <div class="flex-1 flex flex-col min-w-0 bg-transparent">
+        <!-- Top Header -->
+        <header class="h-16 liquid-glass border-b border-border px-lg flex items-center justify-between gap-md shrink-0">
+          <div class="flex items-center gap-sm min-w-0">
+            <h1 id="topbar-page-title" class="font-headline text-title-lg text-text-primary truncate">Overview</h1>
+            <span class="text-border">/</span>
+            <span class="text-body-sm text-text-muted truncate">GM University Campus</span>
+          </div>
+
+          <div class="flex items-center gap-md">
+            <div class="relative hidden md:block w-64">
+              <span class="material-symbols-outlined absolute left-sm top-1/2 -translate-y-1/2 text-text-muted" style="font-size:18px">search</span>
+              <input type="text" placeholder="Search campus..." class="w-full pl-9 pr-sm py-xxs rounded-lg border border-border bg-light-background text-body-sm text-text-primary focus:border-primary focus:ring-1 focus:ring-primary">
+            </div>
+            <button type="button" onclick="showToast(&#39;No unread notifications.&#39;)" class="relative p-xs rounded-lg border border-border bg-light-surface/65 text-text-secondary hover:bg-light-surface transition-colors">
+              <span class="material-symbols-outlined">notifications</span>
+              <span class="w-2 h-2 rounded-full bg-primary absolute top-1.5 right-1.5"></span>
+            </button>
+            <div class="h-6 w-px bg-border"></div>
+            <div class="flex items-center gap-xs">
+              <div id="topbar-avatar" class="w-8 h-8 rounded-full bg-primary-subtle text-primary border border-primary-border flex items-center justify-center text-label-md">
+                VR
+              </div>
+              <span id="topbar-user-name" class="text-label-md text-text-primary hidden sm:inline">Vikram Rao</span>
+            </div>
+          </div>
+        </header>
+
+        <!-- Dynamic Main Content Area -->
+        <main id="portal-main" class="flex-1 p-lg space-y-lg overflow-y-auto"></main>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- MODALS (ADD USER / REPORT LOST ITEM / CREATE ASSIGNMENT)  -->
+  <!-- ========================================================= -->
+  <div id="modal-backdrop" class="hidden fixed inset-0 z-50 bg-text-primary/35 backdrop-blur-md flex items-center justify-center p-md">
+    <div id="modal-container" class="liquid-glass border border-border rounded-2xl shadow-xl w-full max-w-lg p-lg">
+      <!-- Populated dynamically -->
+    </div>
+  </div>
+
+  <script>
+    // =========================================================
+    // STATE & DATA
+    // =========================================================
+    let currentLoginRole = 'student';
+    let activePortal = 'login';
+    let activeSection = 'overview';
+
+    const portalProfiles = {
+      admin: {
+        suite: 'ADMIN SUITE',
+        badge: 'Admin Portal',
+        name: 'Vikram Rao',
+        sub: 'System Administrator',
+        initials: 'VR',
+        nav: [
+          { id: 'overview', label: 'Overview', icon: 'dashboard' },
+          { id: 'users', label: 'User Management', icon: 'group' },
+          { id: 'operations', label: 'Campus Operations', icon: 'apartment' },
+          { id: 'reports', label: 'Reports & Analytics', icon: 'bar_chart' }
+        ]
+      },
+      faculty: {
+        suite: 'FACULTY WORKSPACE',
+        badge: 'Faculty Portal',
+        name: 'Ms. Latha K B',
+        sub: 'Class Coordinator · CS2B (OOPS)',
+        initials: 'LK',
+        nav: [
+          { id: 'dashboard', label: 'Dashboard', icon: 'dashboard' },
+          { id: 'courses', label: 'My Courses', icon: 'menu_book' },
+          { id: 'students', label: 'My Students', icon: 'groups' },
+          { id: 'attendance', label: 'Attendance', icon: 'fact_check' },
+          { id: 'timetable', label: 'Timetable', icon: 'calendar_month' },
+          { id: 'assignments', label: 'Assignments & Exams', icon: 'assignment' },
+          { id: 'booking', label: 'Resource Booking', icon: 'meeting_room' },
+          { id: 'profile', label: 'My Profile', icon: 'person' }
+        ]
+      },
+      student: {
+        suite: 'STUDENT WORKSPACE',
+        badge: 'Student Portal',
+        name: 'Rahul Sharma',
+        sub: '4GM23CS001 · Sem III CS2B',
+        initials: 'RS',
+        nav: [
+          { id: 'dashboard', label: 'Dashboard', icon: 'dashboard' },
+          { id: 'courses', label: 'My Courses', icon: 'menu_book' },
+          { id: 'timetable', label: 'My Timetable', icon: 'calendar_month' },
+          { id: 'assignments', label: 'Assignments & Exams', icon: 'assignment' },
+          { id: 'lostfound', label: 'Lost & Found', icon: 'search_check' },
+          { id: 'services', label: 'Service Requests', icon: 'build' },
+          { id: 'booking', label: 'Resource Booking', icon: 'meeting_room' },
+          { id: 'events', label: 'Campus Events', icon: 'event' },
+          { id: 'profile', label: 'My Profile', icon: 'person' }
+        ]
+      }
+    };
+
+    const directoryUsers = [
+      { name: 'Rahul Sharma', email: 'rahul.sharma@gmuniversity.edu', id: '4GM23CS001', role: 'Student', dept: 'Computer Science', status: 'Active', joined: 'Aug 14, 2023' },
+      { name: 'Ananya Rao', email: 'ananya.rao@gmuniversity.edu', id: '4GM23IS014', role: 'Student', dept: 'Information Science', status: 'Active', joined: 'Aug 16, 2023' },
+      { name: 'Dr. Arjun Kumar', email: 'arjun.kumar@gmuniversity.edu', id: 'FAC1024', role: 'Faculty', dept: 'Computer Science', status: 'Active', joined: 'Jul 01, 2019' },
+      { name: 'Priya Nair', email: 'priya.nair@gmuniversity.edu', id: 'FAC1030', role: 'Faculty', dept: 'Electronics', status: 'Active', joined: 'Jun 12, 2020' },
+      { name: 'Kiran Shetty', email: 'kiran.shetty@gmuniversity.edu', id: 'STF2041', role: 'Staff', dept: 'Administration', status: 'Active', joined: 'Mar 05, 2021' },
+      { name: 'Sneha Patil', email: 'sneha.patil@gmuniversity.edu', id: '4GM23EC019', role: 'Student', dept: 'Electronics', status: 'Inactive', joined: 'Aug 18, 2023' },
+      { name: 'Vikram Rao', email: 'vikram.rao@gmuniversity.edu', id: 'ADM001', role: 'Admin', dept: 'Administration', status: 'Active', joined: 'Jan 10, 2018' }
+    ];
+
+    const facultyStudents = [
+      { name: 'Rahul Sharma', usn: '4GM23CS001', course: 'OOPS (UE25CS2303)', sem: 'Sem 3', attendance: 87, status: 'Present' },
+      { name: 'Ananya Rao', usn: '4GM23CS008', course: 'OOPS (UE25CS2303)', sem: 'Sem 3', attendance: 92, status: 'Present' },
+      { name: 'Karthik Hegde', usn: '4GM23CS015', course: 'COA (UE25CS2302)', sem: 'Sem 3', attendance: 74, status: 'Late' },
+      { name: 'Meera Kulkarni', usn: '4GM23CS022', course: 'Operating Systems (UE25CS2304)', sem: 'Sem 3', attendance: 95, status: 'Present' },
+      { name: 'Rohan Deshmukh', usn: '4GM23CS031', course: 'DCS (UE25CS2301)', sem: 'Sem 3', attendance: 68, status: 'Absent' }
+    ];
+
+    const studentEvents = [
+      { id: 1, title: 'Annual Tech Symposium 2026', date: 'Nov 28, 2026 · 10:00 AM', venue: 'Main Auditorium', desc: 'Keynotes, AI project showcase, and coding sprints.', registered: true },
+      { id: 2, title: 'Cloud & Java Swing Architecture Workshop', date: 'Dec 03, 2026 · 02:00 PM', venue: 'Seminar Hall B', desc: 'Hands-on desktop & cloud integration session.', registered: false },
+      { id: 3, title: 'Campus Placement Readiness Bootcamp', date: 'Dec 09, 2026 · 09:30 AM', venue: 'Placement Cell', desc: 'Mock interviews and system design clinics.', registered: false }
+    ];
+
+    // =========================================================
+    // LOGIN & NAVIGATION
+    // =========================================================
+    function selectLoginRole(role) {
+      currentLoginRole = role;
+      document.querySelectorAll('.login-role-btn').forEach(btn => {
+        btn.className = 'login-role-btn px-sm py-xs rounded-md text-label-md text-text-secondary hover:text-text-primary transition-colors duration-state-change';
+      });
+      const activeBtn = document.getElementById('login-role-' + role);
+      activeBtn.className = 'login-role-btn px-sm py-xs rounded-md text-label-md bg-primary text-on-primary transition-colors duration-state-change';
+
+      const idLabel = document.getElementById('login-id-label');
+      const idInput = document.getElementById('login-identifier');
+      const hint = document.getElementById('login-role-hint');
+      const submitBtn = document.getElementById('login-submit-btn');
+
+      if (role === 'student') {
+        idLabel.textContent = 'Student USN or Email';
+        idInput.value = '4GM23CS001';
+        hint.textContent = 'Student Portal: Sign in with your USN (e.g., 4GM23CS001) or university email.';
+        submitBtn.querySelector('span').textContent = 'Sign In to Student Portal';
+      } else if (role === 'faculty') {
+        idLabel.textContent = 'Faculty Employee ID or Email';
+        idInput.value = 'FAC1024';
+        hint.textContent = 'Faculty Portal: Sign in with your Employee ID (e.g., FAC1024) or department email.';
+        submitBtn.querySelector('span').textContent = 'Sign In to Faculty Portal';
+      } else {
+        idLabel.textContent = 'Administrator ID or Email';
+        idInput.value = 'ADM001';
+        hint.textContent = 'Admin Suite: Sign in with your Administrator ID (e.g., ADM001) to manage campus operations.';
+        submitBtn.querySelector('span').textContent = 'Sign In to Admin Portal';
+      }
+    }
+
+    function togglePasswordVisibility() {
+      const input = document.getElementById('login-password');
+      const icon = document.getElementById('password-eye-icon');
+      if (input.type === 'password') {
+        input.type = 'text';
+        icon.textContent = 'visibility_off';
+      } else {
+        input.type = 'password';
+        icon.textContent = 'visibility';
+      }
+    }
+
+    function handleLoginSubmit(e) {
+      e.preventDefault();
+      openPortal(currentLoginRole);
+    }
+
+    function openPortal(role, sectionId) {
+      activePortal = role;
+      const profile = portalProfiles[role];
+      activeSection = sectionId || profile.nav[0].id;
+
+      document.getElementById('global-role-badge').textContent = profile.badge;
+      document.getElementById('sidebar-suite-label').textContent = profile.suite;
+      document.getElementById('sidebar-avatar').textContent = profile.initials;
+      document.getElementById('sidebar-user-name').textContent = profile.name;
+      document.getElementById('sidebar-user-sub').textContent = profile.sub;
+      document.getElementById('topbar-avatar').textContent = profile.initials;
+      document.getElementById('topbar-user-name').textContent = profile.name;
+
+      // Update top bar switch buttons
+      ['student', 'faculty', 'admin'].forEach(r => {
+        const btn = document.getElementById('switch-btn-' + r);
+        if (r === role) {
+          btn.className = 'portal-switch-btn px-sm py-xxs rounded-md text-label-md bg-primary text-on-primary transition-colors duration-state-change';
+        } else {
+          btn.className = 'portal-switch-btn px-sm py-xxs rounded-md text-label-md text-text-secondary hover:text-text-primary hover:bg-light-surface-raised transition-colors duration-state-change';
+        }
+      });
+
+      renderSidebar();
+      renderMainSection();
+    }
+
+    function switchSection(sectionId) {
+      activeSection = sectionId;
+      renderSidebar();
+      renderMainSection();
+    }
+
+    function renderSidebar() {
+      const profile = portalProfiles[activePortal];
+      const navEl = document.getElementById('sidebar-nav');
+      navEl.innerHTML = profile.nav.map(item => {
+        const isActive = item.id === activeSection;
+        return `
+          <button type="button" onclick="switchSection('${item.id}')"
+            class="w-full flex items-center gap-sm px-sm py-xs rounded-lg text-label-md transition-colors duration-state-change ${
+              isActive
+                ? 'bg-primary text-on-primary shadow-sm'
+                : 'text-text-secondary hover:bg-light-background hover:text-text-primary'
+            }">
+            <span class="material-symbols-outlined">${item.icon}</span>
+            <span class="truncate">${item.label}</span>
+          </button>
+        `;
+      }).join('');
+
+      const activeItem = profile.nav.find(n => n.id === activeSection);
+      document.getElementById('topbar-page-title').textContent = activeItem ? activeItem.label : 'Dashboard';
+    }
+
+    // =========================================================
+    // SECTION RENDERERS
+    // =========================================================
+    function renderMainSection() {
+      const main = document.getElementById('portal-main');
+      if (activePortal === 'admin') {
+        if (activeSection === 'overview') main.innerHTML = renderAdminOverview();
+        else if (activeSection === 'users') main.innerHTML = renderAdminUsers();
+        else if (activeSection === 'operations') main.innerHTML = renderAdminOperations();
+        else main.innerHTML = renderAdminReports();
+      } else if (activePortal === 'faculty') {
+        if (activeSection === 'dashboard') main.innerHTML = renderFacultyDashboard();
+        else if (activeSection === 'courses') main.innerHTML = renderFacultyCourses();
+        else if (activeSection === 'students') main.innerHTML = renderFacultyStudents();
+        else if (activeSection === 'attendance') main.innerHTML = renderFacultyAttendance();
+        else if (activeSection === 'timetable') main.innerHTML = renderWeeklyTimetable('Dr. Arjun Kumar — Faculty Schedule');
+        else if (activeSection === 'assignments') main.innerHTML = renderFacultyAssignments();
+        else if (activeSection === 'booking') main.innerHTML = renderResourceBooking('Faculty Resource Booking');
+        else main.innerHTML = renderProfileView('Dr. Arjun Kumar', 'FAC1024', 'arjun.kumar@gmuniversity.edu', 'Computer Science', 'Associate Professor', 'Role Restriction: Faculty accounts cannot create admin users or access campus-wide audit logs.');
+      } else if (activePortal === 'student') {
+        if (activeSection === 'dashboard') main.innerHTML = renderStudentDashboard();
+        else if (activeSection === 'courses') main.innerHTML = renderStudentCourses();
+        else if (activeSection === 'timetable') main.innerHTML = renderWeeklyTimetable('Rahul Sharma — 3rd Sem CSE (CS2B) Timetable');
+        else if (activeSection === 'assignments') main.innerHTML = renderStudentAssignments();
+        else if (activeSection === 'lostfound') main.innerHTML = renderStudentLostFound();
+        else if (activeSection === 'services') main.innerHTML = renderStudentServices();
+        else if (activeSection === 'booking') main.innerHTML = renderResourceBooking('Student Resource Booking');
+        else if (activeSection === 'events') main.innerHTML = renderStudentEvents();
+        else main.innerHTML = renderProfileView('Rahul Sharma', '4GM23CS001', 'rahul.sharma@gmuniversity.edu', 'Computer Science (SCST)', 'B.Tech CSE · 3rd Sem · Section CS2B (Room C-214)', 'Role Restriction: Students can manage only their own bookings, claims, and personal profile.');
+      }
+    }
+
+    // ----------------- ADMIN PORTAL -----------------
+    function renderAdminOverview() {
+      return `
+        <div class="flex flex-wrap items-center justify-between gap-md">
+          <div>
+            <h2 class="font-headline text-headline-lg text-text-primary">Good morning, Admin</h2>
+            <p class="text-body-md text-text-muted">Here's what's happening across your campus today.</p>
+          </div>
+          <div class="flex items-center gap-sm">
+            <button type="button" onclick="openAddUserModal()" class="px-md py-xs rounded-lg bg-primary hover:bg-primary-hover text-on-primary text-label-md flex items-center gap-xs">
+              <span class="material-symbols-outlined">person_add</span>
+              <span>Add User</span>
+            </button>
+            <button type="button" onclick="switchSection('operations')" class="px-md py-xs rounded-lg bg-light-surface border border-border hover:bg-light-background text-text-primary text-label-md flex items-center gap-xs">
+              <span class="material-symbols-outlined">meeting_room</span>
+              <span>Manage Resources</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-md">
+          ${statCard('Total Students', '2,100', '+4.2% this semester', 'school')}
+          ${statCard('Faculty Members', '180', '12 departments active', 'supervisor_account')}
+          ${statCard('Active Service Requests', '24', '6 high priority', 'build')}
+          ${statCard('Resource Bookings', '48', '78% avg utilization', 'event_available')}
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-lg">
+          <div class="lg:col-span-2 bg-light-surface border border-border rounded-xl p-lg">
+            <div class="flex items-center justify-between mb-md">
+              <div>
+                <h3 class="font-headline text-title-lg text-text-primary">Campus Activity Overview</h3>
+                <p class="text-body-sm text-text-muted">Daily bookings, service tickets, and portal logins</p>
+              </div>
+              <span class="px-xs py-xxs rounded-md bg-primary-subtle text-primary text-label-sm border border-primary-border">This Week</span>
+            </div>
+            <div class="grid grid-cols-7 gap-sm items-end h-44 pt-md">
+              ${[
+                { day: 'Mon', h: '65%' }, { day: 'Tue', h: '82%' }, { day: 'Wed', h: '94%' },
+                { day: 'Thu', h: '76%' }, { day: 'Fri', h: '88%' }, { day: 'Sat', h: '48%' }, { day: 'Sun', h: '24%' }
+              ].map(b => `
+                <div class="flex flex-col items-center gap-xs h-full justify-end">
+                  <div class="w-full max-w-[36px] bg-primary rounded-t-md" style="height:${b.h}"></div>
+                  <span class="text-body-sm text-text-muted">${b.day}</span>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="bg-light-surface border border-border rounded-xl p-lg space-y-md">
+            <h3 class="font-headline text-title-lg text-text-primary">Resource Utilization</h3>
+            ${progressRow('Classrooms', 78)}
+            ${progressRow('Laboratories', 84)}
+            ${progressRow('Seminar Halls', 62)}
+            <div class="pt-sm border-t border-border-light flex flex-wrap gap-xs">
+              <button type="button" onclick="switchSection('users')" class="px-sm py-xxs rounded-md bg-light-background border border-border text-label-md text-text-primary hover:bg-primary-subtle">Review Users</button>
+              <button type="button" onclick="switchSection('reports')" class="px-sm py-xxs rounded-md bg-light-background border border-border text-label-md text-text-primary hover:bg-primary-subtle">View Reports</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-light-surface border border-border rounded-xl overflow-hidden">
+          <div class="px-lg py-md border-b border-border-light flex items-center justify-between">
+            <h3 class="font-headline text-title-lg text-text-primary">Recent Campus Activity</h3>
+            <span class="text-body-sm text-text-muted">Live Feed</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-background border-b border-border text-label-sm text-text-muted uppercase">
+                <tr>
+                  <th class="px-lg py-sm">Activity</th>
+                  <th class="px-lg py-sm">User</th>
+                  <th class="px-lg py-sm">Date</th>
+                  <th class="px-lg py-sm">Status</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-border-light text-body-md">
+                <tr><td class="px-lg py-sm font-medium">Lab 2 Projector Maintenance</td><td class="px-lg py-sm text-text-secondary">Dr. Arjun Kumar</td><td class="px-lg py-sm text-text-muted tabular-nums">Nov 23, 2026</td><td class="px-lg py-sm">${statusBadge('In Progress', 'warning')}</td></tr>
+                <tr><td class="px-lg py-sm font-medium">Seminar Hall B Reservation</td><td class="px-lg py-sm text-text-secondary">Rahul Sharma</td><td class="px-lg py-sm text-text-muted tabular-nums">Nov 23, 2026</td><td class="px-lg py-sm">${statusBadge('Approved', 'success')}</td></tr>
+                <tr><td class="px-lg py-sm font-medium">Lost ID Card Ownership Claim</td><td class="px-lg py-sm text-text-secondary">Ananya Rao</td><td class="px-lg py-sm text-text-muted tabular-nums">Nov 22, 2026</td><td class="px-lg py-sm">${statusBadge('Under Review', 'info')}</td></tr>
+                <tr><td class="px-lg py-sm font-medium">Tech Symposium Event Registration</td><td class="px-lg py-sm text-text-secondary">Priya Nair</td><td class="px-lg py-sm text-text-muted tabular-nums">Nov 22, 2026</td><td class="px-lg py-sm">${statusBadge('Completed', 'success')}</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderAdminUsers() {
+      return `
+        <div class="flex flex-wrap items-center justify-between gap-md">
+          <div>
+            <h2 class="font-headline text-headline-lg text-text-primary">User Management</h2>
+            <p class="text-body-md text-text-muted">Manage students, faculty members and staff accounts across your campus.</p>
+          </div>
+          <div class="flex items-center gap-sm">
+            <button type="button" onclick="openAddUserModal()" class="px-md py-xs rounded-lg bg-primary hover:bg-primary-hover text-on-primary text-label-md flex items-center gap-xs">
+              <span class="material-symbols-outlined">add</span>
+              <span>Add User</span>
+            </button>
+            <button type="button" onclick="showToast('Exported 2,450 user records to CSV.')" class="px-md py-xs rounded-lg bg-light-surface border border-border hover:bg-light-background text-text-primary text-label-md flex items-center gap-xs">
+              <span class="material-symbols-outlined">download</span>
+              <span>Export Users</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-md">
+          ${statCard('Total Users', '2,450', 'Registered campus accounts', 'group')}
+          ${statCard('Students', '2,100', 'Active student accounts', 'school')}
+          ${statCard('Faculty Members', '180', 'Teaching staff', 'supervisor_account')}
+          ${statCard('Staff Members', '170', 'Administrative & support', 'badge')}
+        </div>
+
+        <div class="bg-light-surface border border-border rounded-xl overflow-hidden">
+          <div class="p-lg border-b border-border-light flex flex-wrap items-center justify-between gap-md">
+            <div>
+              <h3 class="font-headline text-title-lg text-text-primary">All Users</h3>
+              <p class="text-body-sm text-text-muted">View and manage registered campus accounts.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-xs">
+              <input id="admin-user-search" oninput="filterAdminUsers()" type="text" placeholder="Search by name, email, USN or ID..."
+                class="w-64 px-sm py-xxs rounded-lg border border-border text-body-sm text-text-primary focus:border-primary" />
+              <select id="admin-role-filter" onchange="filterAdminUsers()" class="px-sm py-xxs rounded-lg border border-border text-body-sm text-text-primary">
+                <option value="">All Roles</option>
+                <option value="Student">Student</option>
+                <option value="Faculty">Faculty</option>
+                <option value="Staff">Staff</option>
+                <option value="Admin">Admin</option>
+              </select>
+              <button type="button" onclick="resetAdminUserFilters()" class="px-sm py-xxs text-label-md text-primary hover:underline">Clear Filters</button>
+            </div>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-background border-b border-border text-label-sm text-text-muted uppercase">
+                <tr>
+                  <th class="px-lg py-sm">User</th>
+                  <th class="px-lg py-sm">User ID</th>
+                  <th class="px-lg py-sm">Role</th>
+                  <th class="px-lg py-sm">Department</th>
+                  <th class="px-lg py-sm">Status</th>
+                  <th class="px-lg py-sm">Joined Date</th>
+                  <th class="px-lg py-sm text-right">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="admin-users-tbody" class="divide-y divide-border-light text-body-md">
+                ${renderAdminUserRows(directoryUsers)}
+              </tbody>
+            </table>
+          </div>
+          <div class="px-lg py-sm border-t border-border-light flex items-center justify-between text-body-sm text-text-muted">
+            <span>Showing 1–7 of 2,450 users</span>
+            <div class="flex items-center gap-xs">
+              <button type="button" class="px-xs py-xxs rounded border border-border bg-light-surface">Previous</button>
+              <button type="button" class="px-xs py-xxs rounded bg-primary text-on-primary">1</button>
+              <button type="button" class="px-xs py-xxs rounded border border-border bg-light-surface">2</button>
+              <button type="button" class="px-xs py-xxs rounded border border-border bg-light-surface">Next</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderAdminUserRows(list) {
+      if (!list.length) {
+        return `<tr><td colspan="7" class="px-lg py-xl text-center text-text-muted">No matching campus accounts found.</td></tr>`;
+      }
+      return list.map(u => {
+        const initials = u.name.split(' ').map(p => p[0]).slice(0, 2).join('');
+        const stVariant = u.status === 'Active' ? 'success' : 'warning';
+        return `
+          <tr class="hover:bg-light-background/60">
+            <td class="px-lg py-sm">
+              <div class="flex items-center gap-sm">
+                <div class="w-8 h-8 rounded-full bg-primary-subtle text-primary border border-primary-border flex items-center justify-center text-label-sm shrink-0">${initials}</div>
+                <div>
+                  <div class="text-label-md text-text-primary">${u.name}</div>
+                  <div class="text-body-sm text-text-muted">${u.email}</div>
+                </div>
+              </div>
+            </td>
+            <td class="px-lg py-sm tabular-nums text-text-secondary">${u.id}</td>
+            <td class="px-lg py-sm">${statusBadge(u.role, 'info')}</td>
+            <td class="px-lg py-sm text-text-secondary">${u.dept}</td>
+            <td class="px-lg py-sm">${statusBadge(u.status, stVariant)}</td>
+            <td class="px-lg py-sm text-text-muted tabular-nums">${u.joined}</td>
+            <td class="px-lg py-sm text-right">
+              <button type="button" onclick="showToast('Viewing profile for ${u.name}')" class="p-xxs text-text-muted hover:text-primary"><span class="material-symbols-outlined">visibility</span></button>
+              <button type="button" onclick="showToast('Deactivation preserves historical records for ${u.id}.')" class="p-xxs text-text-muted hover:text-error"><span class="material-symbols-outlined">person_off</span></button>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function filterAdminUsers() {
+      const q = (document.getElementById('admin-user-search')?.value || '').toLowerCase();
+      const role = document.getElementById('admin-role-filter')?.value || '';
+      const filtered = directoryUsers.filter(u =>
+        (!role || u.role === role) &&
+        (!q || u.name.toLowerCase().includes(q) || u.email.toLowerCase().includes(q) || u.id.toLowerCase().includes(q))
+      );
+      document.getElementById('admin-users-tbody').innerHTML = renderAdminUserRows(filtered);
+    }
+
+    function resetAdminUserFilters() {
+      if (document.getElementById('admin-user-search')) document.getElementById('admin-user-search').value = '';
+      if (document.getElementById('admin-role-filter')) document.getElementById('admin-role-filter').value = '';
+      filterAdminUsers();
+    }
+
+    function renderAdminOperations() {
+      return `
+        <div>
+          <h2 class="font-headline text-headline-lg text-text-primary">Campus Operations</h2>
+          <p class="text-body-md text-text-muted">Approve room bookings, review lost &amp; found claims, and assign service tickets.</p>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-lg">
+          <div class="bg-light-surface border border-border rounded-xl p-lg space-y-md">
+            <h3 class="font-headline text-title-lg text-text-primary">Pending Resource Approvals</h3>
+            <div class="space-y-sm">
+              <div class="p-md rounded-lg bg-light-background border border-border-light flex items-center justify-between gap-sm">
+                <div>
+                  <div class="text-label-md text-text-primary">Seminar Hall B · Robotics Club Demo</div>
+                  <div class="text-body-sm text-text-muted">Requested by Rahul Sharma · Nov 25, 02:00 PM</div>
+                </div>
+                <button type="button" onclick="showToast('Booking approved!')" class="px-sm py-xxs rounded-md bg-primary text-on-primary text-label-sm">Approve</button>
+              </div>
+              <div class="p-md rounded-lg bg-light-background border border-border-light flex items-center justify-between gap-sm">
+                <div>
+                  <div class="text-label-md text-text-primary">Computing Lab 2 · Extra Practical Session</div>
+                  <div class="text-body-sm text-text-muted">Requested by Dr. Arjun Kumar · Nov 26, 10:00 AM</div>
+                </div>
+                <button type="button" onclick="showToast('Booking approved!')" class="px-sm py-xxs rounded-md bg-primary text-on-primary text-label-sm">Approve</button>
+              </div>
+            </div>
+          </div>
+          <div class="bg-light-surface border border-border rounded-xl p-lg space-y-md">
+            <h3 class="font-headline text-title-lg text-text-primary">Service Requests Queue</h3>
+            <div class="space-y-sm">
+              <div class="p-md rounded-lg bg-light-background border border-border-light flex items-center justify-between">
+                <div>
+                  <div class="text-label-md text-text-primary">Room 204 AC Maintenance</div>
+                  <div class="text-body-sm text-text-muted">Ticket #SR-409 · Assigned to Facilities</div>
+                </div>
+                ${statusBadge('In Progress', 'warning')}
+              </div>
+              <div class="p-md rounded-lg bg-light-background border border-border-light flex items-center justify-between">
+                <div>
+                  <div class="text-label-md text-text-primary">Library Wi-Fi Access Point</div>
+                  <div class="text-body-sm text-text-muted">Ticket #SR-412 · Network Ops</div>
+                </div>
+                ${statusBadge('Resolved', 'success')}
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderAdminReports() {
+      return `
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 class="font-headline text-headline-lg text-text-primary">Reports &amp; Analytics</h2>
+            <p class="text-body-md text-text-muted">Campus-wide attendance, resource utilization, and operational metrics.</p>
+          </div>
+          <button type="button" onclick="showToast('Campus Analytics PDF report generated.')" class="px-md py-xs rounded-lg bg-primary text-on-primary text-label-md">Download Executive Report</button>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+          ${statCard('Avg Campus Attendance', '86.4%', 'Across 12 departments', 'fact_check')}
+          ${statCard('Ticket Resolution SLA', '94.2%', 'Avg 4.2 hrs response', 'verified')}
+          ${statCard('Lost Items Returned', '89%', '142 items matched', 'inventory_2')}
+        </div>
+      `;
+    }
+
+    // ----------------- FACULTY PORTAL -----------------
+    function renderFacultyDashboard() {
+      return `
+        <div class="flex flex-wrap items-center justify-between gap-md">
+          <div>
+            <h2 class="font-headline text-headline-lg text-text-primary">Good morning, Ms. Latha K B</h2>
+            <p class="text-body-md text-text-muted">Class Coordinator (Sem III · CS2B · Room C-214) &amp; OOPS Course Coordinator.</p>
+          </div>
+          <div class="flex items-center gap-sm">
+            <button type="button" onclick="switchSection('attendance')" class="px-md py-xs rounded-lg bg-primary hover:bg-primary-hover text-on-primary text-label-md flex items-center gap-xs">
+              <span class="material-symbols-outlined">fact_check</span>
+              <span>Mark Attendance</span>
+            </button>
+            <button type="button" onclick="openCreateAssignmentModal()" class="px-md py-xs rounded-lg bg-light-surface border border-border text-text-primary text-label-md flex items-center gap-xs">
+              <span class="material-symbols-outlined">add_task</span>
+              <span>Create Assignment</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-md">
+          ${statCard('CS2B Courses', '7', '20 Total Credits · Sem III', 'menu_book')}
+          ${statCard('Faculty Mentors', '2', 'T1: Ms. Deepthi · T2: Ms. Shalini', 'groups')}
+          ${statCard('Term I Exam', 'Oct 12', '12/10/2026 – 17/10/2026', 'schedule')}
+          ${statCard('Term II Exam', 'Dec 14', '14/12/2026 – 02/01/2027', 'assignment_late')}
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-lg">
+          <div class="bg-light-surface border border-border rounded-xl p-lg space-y-md">
+            <h3 class="font-headline text-title-lg text-text-primary">Today's Schedule (CS2B · Room C-214)</h3>
+            <div class="space-y-sm">
+              ${scheduleRow('08:00 AM', 'DSC(L) — Discrete Structure', 'Mrs. Savitha K C · UE25CS2301', 'Completed', 'success')}
+              ${scheduleRow('10:10 AM', 'COA(L) — Computer Org & Arch', 'Mr. Ravinandan R Jannu · UE25CS2302', 'Completed', 'success')}
+              ${scheduleRow('11:00 AM', 'OOPS-PBL — OOP with Practice', 'Ms. Latha K B · UE25CS2303', 'In Session', 'info')}
+              ${scheduleRow('01:40 PM', 'OOPS(T) & Student Affairs Club', 'Ms. Latha K B · Room C-214', 'Upcoming', 'warning')}
+            </div>
+          </div>
+
+          <div class="bg-light-surface border border-border rounded-xl p-lg space-y-md">
+            <h3 class="font-headline text-title-lg text-text-primary">Course Coordinators (CS2B)</h3>
+            <div class="space-y-xs text-body-sm">
+              <div class="flex justify-between py-xxs border-b border-border-light"><span class="font-medium text-text-primary">UE25CS2301 · DCS</span><span class="text-text-secondary">Mrs. Savitha K C</span></div>
+              <div class="flex justify-between py-xxs border-b border-border-light"><span class="font-medium text-text-primary">UE25CS2302 · COA</span><span class="text-text-secondary">Mr. Ravinandan R Jannu</span></div>
+              <div class="flex justify-between py-xxs border-b border-border-light"><span class="font-medium text-text-primary">UE25CS2303 · OOPS</span><span class="text-primary font-semibold">Ms. Latha K B</span></div>
+              <div class="flex justify-between py-xxs border-b border-border-light"><span class="font-medium text-text-primary">UE25CS2304 · OS</span><span class="text-text-secondary">Mrs. Sindhu R.R</span></div>
+              <div class="flex justify-between py-xxs border-b border-border-light"><span class="font-medium text-text-primary">CS25TSCS03 · Technical Skills</span><span class="text-text-secondary">Ms. Sanjana A T</span></div>
+              <div class="flex justify-between py-xxs border-b border-border-light"><span class="font-medium text-text-primary">PS25CASP02 · Life-skills</span><span class="text-text-secondary">Mr. Govinda Leeladhara Joshi</span></div>
+              <div class="flex justify-between py-xxs"><span class="font-medium text-text-primary">SE25SADS01 · Yoga/Gymnasium</span><span class="text-text-secondary">Ms. Nanditha G</span></div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderFacultyCourses() {
+      const courses = [
+        { code: 'UE25CS2301', name: 'Discrete Structure for Computer Science (DCS)', coord: 'Mrs. Savitha K C', cr: '4 Cr (L:3 T:2 P:0)' },
+        { code: 'UE25CS2302', name: 'Computer Organization and Architecture (COA)', coord: 'Mr. Ravinandan R Jannu', cr: '4 Cr (L:4 T:0 P:0)' },
+        { code: 'UE25CS2303', name: 'Object Oriented Programming with Practice (OOPS)', coord: 'Ms. Latha K B', cr: '4 Cr (L:2 T:2 P:2)' },
+        { code: 'UE25CS2304', name: 'Operating System (OS)', coord: 'Mrs. Sindhu R.R', cr: '4 Cr (L:3 T:0 P:2)' },
+        { code: 'CS25TSCS03', name: 'Technical skills (TC)', coord: 'Ms. Sanjana A T', cr: '2 Cr (L:0 T:0 P:2)' },
+        { code: 'PS25CASP02', name: 'Life-skills (LS)', coord: 'Mr. Govinda Leeladhara Joshi', cr: '1 Cr (L:1 T:0 P:0)' },
+        { code: 'SE25SADS01', name: 'Yoga/gymnasium (YG)', coord: 'Ms. Nanditha G', cr: '1 Cr (L:0 T:0 P:2)' }
+      ];
+      return `
+        <div>
+          <h2 class="font-headline text-headline-lg text-text-primary">Subject Allocation &amp; Course Coordinators</h2>
+          <p class="text-body-md text-text-muted">Sem III · Section CS2B · Room C-214 · Class Coordinator: Ms. Latha K B (Total 20 Credits).</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-md">
+          ${courses.map(c => `
+            <div class="bg-light-surface border border-border rounded-xl p-lg flex flex-col justify-between gap-md">
+              <div>
+                <div class="flex items-center justify-between">
+                  <span class="px-xs py-xxs rounded-md bg-primary-subtle text-primary text-label-sm border border-primary-border">${c.code}</span>
+                  <span class="text-body-sm text-text-muted">${c.cr}</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-text-primary mt-sm">${c.name}</h3>
+                <p class="text-body-sm text-text-secondary mt-xxs">Course Coordinator: <strong class="text-text-primary">${c.coord}</strong></p>
+              </div>
+              <button type="button" onclick="switchSection('students')" class="w-full py-xs rounded-lg border border-border text-label-md text-text-primary hover:bg-light-background">View CS2B Students</button>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function renderFacultyStudents() {
+      return `
+        <div>
+          <h2 class="font-headline text-headline-lg text-text-primary">My Students</h2>
+          <p class="text-body-md text-text-muted">Students enrolled strictly in your assigned course sections.</p>
+        </div>
+        <div class="bg-light-surface border border-border rounded-xl overflow-hidden">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-background border-b border-border text-label-sm text-text-muted uppercase">
+              <tr>
+                <th class="px-lg py-sm">Student Name</th>
+                <th class="px-lg py-sm">USN</th>
+                <th class="px-lg py-sm">Course</th>
+                <th class="px-lg py-sm">Attendance</th>
+                <th class="px-lg py-sm">Standing</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border-light text-body-md">
+              ${facultyStudents.map(s => `
+                <tr>
+                  <td class="px-lg py-sm font-medium text-text-primary">${s.name}</td>
+                  <td class="px-lg py-sm tabular-nums text-text-secondary">${s.usn}</td>
+                  <td class="px-lg py-sm text-text-secondary">${s.course}</td>
+                  <td class="px-lg py-sm tabular-nums font-semibold ${s.attendance < 75 ? 'text-error' : 'text-success'}">${s.attendance}%</td>
+                  <td class="px-lg py-sm">${statusBadge(s.attendance < 75 ? 'Low Attendance' : 'Good Standing', s.attendance < 75 ? 'warning' : 'success')}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    function renderFacultyAttendance() {
+      return `
+        <div class="flex flex-wrap items-center justify-between gap-md">
+          <div>
+            <h2 class="font-headline text-headline-lg text-text-primary">Attendance Management</h2>
+            <p class="text-body-md text-text-muted">OOPS with Practice (UE25CS2303) · CS2B · Room C-214</p>
+          </div>
+          <button type="button" onclick="showToast('Attendance saved for CS2B (UE25CS2303).')" class="px-md py-xs rounded-lg bg-primary hover:bg-primary-hover text-on-primary text-label-md">
+            Save Attendance
+          </button>
+        </div>
+        <div class="bg-light-surface border border-border rounded-xl overflow-hidden">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-background border-b border-border text-label-sm text-text-muted uppercase">
+              <tr>
+                <th class="px-lg py-sm">Student</th>
+                <th class="px-lg py-sm">USN</th>
+                <th class="px-lg py-sm">Current %</th>
+                <th class="px-lg py-sm">Mark Status</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border-light text-body-md">
+              ${facultyStudents.map((s, idx) => `
+                <tr>
+                  <td class="px-lg py-sm font-medium text-text-primary">${s.name}</td>
+                  <td class="px-lg py-sm tabular-nums text-text-secondary">${s.usn}</td>
+                  <td class="px-lg py-sm tabular-nums">${s.attendance}%</td>
+                  <td class="px-lg py-sm">
+                    <div class="inline-flex rounded-lg border border-border overflow-hidden">
+                      <button type="button" onclick="markAtt(${idx}, 'Present')" class="px-sm py-xxs text-label-sm ${s.status === 'Present' ? 'bg-success text-on-primary' : 'bg-light-surface text-text-secondary'}">Present</button>
+                      <button type="button" onclick="markAtt(${idx}, 'Late')" class="px-sm py-xxs text-label-sm ${s.status === 'Late' ? 'bg-warning text-on-primary' : 'bg-light-surface text-text-secondary'}">Late</button>
+                      <button type="button" onclick="markAtt(${idx}, 'Absent')" class="px-sm py-xxs text-label-sm ${s.status === 'Absent' ? 'bg-error text-on-primary' : 'bg-light-surface text-text-secondary'}">Absent</button>
+                    </div>
+                  </td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    function markAtt(idx, status) {
+      facultyStudents[idx].status = status;
+      renderMainSection();
+    }
+
+    function renderFacultyAssignments() {
+      return `
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 class="font-headline text-headline-lg text-text-primary">Assignments &amp; Exams</h2>
+            <p class="text-body-md text-text-muted">Publish coursework and review student submissions.</p>
+          </div>
+          <button type="button" onclick="openCreateAssignmentModal()" class="px-md py-xs rounded-lg bg-primary text-on-primary text-label-md">+ Create Assignment</button>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+          <div class="bg-light-surface border border-border rounded-xl p-lg space-y-sm">
+            <div class="flex items-center justify-between">
+              <span class="text-label-sm text-primary bg-primary-subtle px-xs py-xxs rounded">UE25CS2303 · OOPS</span>
+              <span class="text-body-sm text-text-muted">Due Nov 28</span>
+            </div>
+            <h3 class="text-title-lg text-text-primary">Java Inheritance &amp; Polymorphism PBL</h3>
+            <p class="text-body-sm text-text-muted">Coordinator: Ms. Latha K B · 12 pending evaluation</p>
+          </div>
+          <div class="bg-light-surface border border-border rounded-xl p-lg space-y-sm">
+            <div class="flex items-center justify-between">
+              <span class="text-label-sm text-primary bg-primary-subtle px-xs py-xxs rounded">UE25CS2304 · OS</span>
+              <span class="text-body-sm text-text-muted">Due Dec 02</span>
+            </div>
+            <h3 class="text-title-lg text-text-primary">CPU Scheduling Simulation</h3>
+            <p class="text-body-sm text-text-muted">Coordinator: Mrs. Sindhu R.R · 14 pending evaluation</p>
+          </div>
+        </div>
+      `;
+    }
+
+    // ----------------- STUDENT PORTAL -----------------
+    function renderStudentDashboard() {
+      return `
+        <div class="flex flex-wrap items-center justify-between gap-md">
+          <div>
+            <h2 class="font-headline text-headline-lg text-text-primary">Welcome back, Rahul!</h2>
+            <p class="text-body-md text-text-muted">B.Tech CSE · 3rd Sem (CS2B) · Room C-214 · Class Coordinator: Ms. Latha K B</p>
+          </div>
+          <div class="flex items-center gap-sm">
+            <button type="button" onclick="openReportLostModal()" class="px-md py-xs rounded-lg bg-primary hover:bg-primary-hover text-on-primary text-label-md flex items-center gap-xs">
+              <span class="material-symbols-outlined">report</span>
+              <span>Report Lost Item</span>
+            </button>
+            <button type="button" onclick="switchSection('booking')" class="px-md py-xs rounded-lg bg-light-surface border border-border text-text-primary text-label-md flex items-center gap-xs">
+              <span class="material-symbols-outlined">meeting_room</span>
+              <span>Book a Resource</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="bg-primary-subtle border border-primary-border rounded-xl px-lg py-sm flex flex-wrap items-center justify-between gap-sm text-body-sm">
+          <div class="flex items-center gap-sm text-text-primary">
+            <span class="material-symbols-outlined text-primary">verified</span>
+            <span><strong>Academic Year 2026-27 (Scheme 2026):</strong> 17/08/2026 – 12/12/2026</span>
+          </div>
+          <div class="text-text-secondary">
+            <strong>Faculty Mentors:</strong> Batch T1: Ms. Deepthi H G · Batch T2: Ms. Shalini M R
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-md">
+          ${statCard('Enrolled Courses', '7', '20 Credits · 3rd Sem CS2B', 'menu_book')}
+          ${statCard('Attendance', '87%', 'Above 75% threshold', 'fact_check')}
+          ${statCard('Term I Exam', 'Oct 12', '12/10/2026 – 17/10/2026', 'assignment')}
+          ${statCard('Term II Exam', 'Dec 14', '14/12/2026 – 02/01/2027', 'quiz')}
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-lg">
+          <div class="bg-light-surface border border-border rounded-xl p-lg space-y-md">
+            <div class="flex items-center justify-between">
+              <h3 class="font-headline text-title-lg text-text-primary">Today's Timetable (CS2B · Room C-214)</h3>
+              <button type="button" onclick="switchSection('timetable')" class="text-label-md text-primary hover:underline">Full Week →</button>
+            </div>
+            <div class="space-y-sm">
+              ${scheduleRow('08:00 AM', 'DSC(L) — Discrete Structure', 'Mrs. Savitha K C · UE25CS2301', 'Completed', 'completed')}
+              ${scheduleRow('08:50 AM', 'OS-PBL — Operating System', 'Mrs. Sindhu R.R · UE25CS2304', 'Ongoing', 'ongoing')}
+              ${scheduleRow('10:10 AM', 'COA(L) & OOPS-PBL', 'Mr. Ravinandan R Jannu / Ms. Latha K B', 'Upcoming', 'upcoming')}
+              ${scheduleRow('01:40 PM', 'OOPS(T) & Student Affairs Club', 'Ms. Latha K B · Room C-214', 'Scheduled', 'scheduled')}
+            </div>
+          </div>
+
+          <div class="bg-light-surface border border-border rounded-xl p-lg space-y-md">
+            <h3 class="font-headline text-title-lg text-text-primary">Quick Campus Actions</h3>
+            <div class="grid grid-cols-2 gap-sm">
+              <button type="button" onclick="switchSection('lostfound')" class="p-md rounded-lg bg-light-background border border-border-light text-left hover:border-primary">
+                <span class="material-symbols-outlined text-primary">search_check</span>
+                <div class="text-label-md text-text-primary mt-xs">Lost &amp; Found</div>
+                <div class="text-body-sm text-text-muted">Browse or claim items</div>
+              </button>
+              <button type="button" onclick="switchSection('services')" class="p-md rounded-lg bg-light-background border border-border-light text-left hover:border-primary">
+                <span class="material-symbols-outlined text-primary">build</span>
+                <div class="text-label-md text-text-primary mt-xs">Service Request</div>
+                <div class="text-body-sm text-text-muted">Report hostel/lab issue</div>
+              </button>
+              <button type="button" onclick="switchSection('assignments')" class="p-md rounded-lg bg-light-background border border-border-light text-left hover:border-primary">
+                <span class="material-symbols-outlined text-primary">upload_file</span>
+                <div class="text-label-md text-text-primary mt-xs">Submit Work</div>
+                <div class="text-body-sm text-text-muted">3rd Sem PBL &amp; Exams</div>
+              </button>
+              <button type="button" onclick="switchSection('courses')" class="p-md rounded-lg bg-light-background border border-border-light text-left hover:border-primary">
+                <span class="material-symbols-outlined text-primary">menu_book</span>
+                <div class="text-label-md text-text-primary mt-xs">3rd Sem Courses</div>
+                <div class="text-body-sm text-text-muted">7 subjects · 20 credits</div>
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderStudentCourses() {
+      const courses = [
+        { code: 'UE25CS2301', name: 'Discrete Structure for Computer Science (DCS)', faculty: 'Mrs. Savitha K C', cr: '4 Cr (3-2-0)', att: 89 },
+        { code: 'UE25CS2302', name: 'Computer Organization and Architecture (COA)', faculty: 'Mr. Ravinandan R Jannu', cr: '4 Cr (4-0-0)', att: 86 },
+        { code: 'UE25CS2303', name: 'Object Oriented Programming with Practice (OOPS)', faculty: 'Ms. Latha K B', cr: '4 Cr (2-2-2)', att: 91 },
+        { code: 'UE25CS2304', name: 'Operating System (OS)', faculty: 'Mrs. Sindhu R.R', cr: '4 Cr (3-0-2)', att: 84 },
+        { code: 'CS25TSCS03', name: 'Technical skills (TC)', faculty: 'Ms. Sanjana A T', cr: '2 Cr (0-0-2)', att: 88 },
+        { code: 'PS25CASP02', name: 'Life-skills (LS)', faculty: 'Mr. Govinda Leeladhara Joshi', cr: '1 Cr (1-0-0)', att: 90 },
+        { code: 'SE25SADS01', name: 'Yoga/gymnasium (YG)', faculty: 'Ms. Nanditha G', cr: '1 Cr (0-0-2)', att: 92 }
+      ];
+      return `
+        <div>
+          <h2 class="font-headline text-headline-lg text-text-primary">My Courses — 3rd Sem (CS2B)</h2>
+          <p class="text-body-md text-text-muted">Academic Year 2026-27 · Scheme 2026 · Total Credits: 20 · Class Coordinator: Ms. Latha K B</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-md">
+          ${courses.map(c => `
+            <div class="bg-light-surface border border-border rounded-xl p-lg space-y-sm">
+              <div class="flex items-center justify-between">
+                <span class="px-xs py-xxs rounded bg-primary-subtle text-primary text-label-sm border border-primary-border">${c.code}</span>
+                <span class="text-label-md text-success tabular-nums">${c.att}% Attendance</span>
+              </div>
+              <h3 class="text-title-lg text-text-primary">${c.name}</h3>
+              <p class="text-body-sm text-text-muted">Coordinator: ${c.faculty} · ${c.cr}</p>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function renderStudentAssignments() {
+      return `
+        <div>
+          <h2 class="font-headline text-headline-lg text-text-primary">Assignments &amp; Term Examinations (3rd Sem)</h2>
+          <p class="text-body-md text-text-muted">Track CS2B coursework deadlines and official GM University Term Exam windows.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+          <div class="bg-light-surface border border-border rounded-xl p-lg flex items-center justify-between">
+            <div>
+              <div class="text-label-sm text-primary uppercase">Term Examination I</div>
+              <div class="font-headline text-title-lg text-text-primary mt-xxs">12/10/2026 to 17/10/2026</div>
+              <div class="text-body-sm text-text-muted">Sem III · Section CS2B · Room C-214</div>
+            </div>
+            ${statusBadge('Scheduled', 'info')}
+          </div>
+          <div class="bg-light-surface border border-border rounded-xl p-lg flex items-center justify-between">
+            <div>
+              <div class="text-label-sm text-primary uppercase">Term Examination II</div>
+              <div class="font-headline text-title-lg text-text-primary mt-xxs">14/12/2026 to 02/01/2027</div>
+              <div class="text-body-sm text-text-muted">Sem III · Section CS2B · Room C-214</div>
+            </div>
+            ${statusBadge('Upcoming', 'warning')}
+          </div>
+        </div>
+        <div class="bg-light-surface border border-border rounded-xl overflow-hidden">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-background border-b border-border text-label-sm text-text-muted uppercase">
+              <tr>
+                <th class="px-lg py-sm">Assignment Title</th>
+                <th class="px-lg py-sm">Course &amp; Coordinator</th>
+                <th class="px-lg py-sm">Due Date</th>
+                <th class="px-lg py-sm">Status</th>
+                <th class="px-lg py-sm text-right">Action</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border-light text-body-md">
+              <tr>
+                <td class="px-lg py-sm font-medium">Java Inheritance &amp; Polymorphism PBL</td>
+                <td class="px-lg py-sm text-text-secondary">UE25CS2303 (OOPS) · Ms. Latha K B</td>
+                <td class="px-lg py-sm tabular-nums text-text-muted">Nov 30, 2026</td>
+                <td class="px-lg py-sm">${statusBadge('Pending', 'warning')}</td>
+                <td class="px-lg py-sm text-right"><button type="button" onclick="showToast('OOPS-PBL assignment uploaded!')" class="px-sm py-xxs rounded-md bg-primary text-on-primary text-label-sm">Submit</button></td>
+              </tr>
+              <tr>
+                <td class="px-lg py-sm font-medium">Process Scheduling &amp; OS-PBL</td>
+                <td class="px-lg py-sm text-text-secondary">UE25CS2304 (OS) · Mrs. Sindhu R.R</td>
+                <td class="px-lg py-sm tabular-nums text-text-muted">Dec 03, 2026</td>
+                <td class="px-lg py-sm">${statusBadge('Pending', 'warning')}</td>
+                <td class="px-lg py-sm text-right"><button type="button" onclick="showToast('OS-PBL assignment uploaded!')" class="px-sm py-xxs rounded-md bg-primary text-on-primary text-label-sm">Submit</button></td>
+              </tr>
+              <tr>
+                <td class="px-lg py-sm font-medium">Graph Theory &amp; Relations Tutorial</td>
+                <td class="px-lg py-sm text-text-secondary">UE25CS2301 (DCS) · Mrs. Savitha K C</td>
+                <td class="px-lg py-sm tabular-nums text-text-muted">Nov 20, 2026</td>
+                <td class="px-lg py-sm">${statusBadge('Submitted', 'success')}</td>
+                <td class="px-lg py-sm text-right text-body-sm text-text-muted">Graded (19/20)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    function renderStudentLostFound() {
+      return `
+        <div class="flex flex-wrap items-center justify-between gap-md">
+          <div>
+            <h2 class="font-headline text-headline-lg text-text-primary">Lost &amp; Found</h2>
+            <p class="text-body-md text-text-muted">Report missing belongings or submit an ownership claim.</p>
+          </div>
+          <button type="button" onclick="openReportLostModal()" class="px-md py-xs rounded-lg bg-primary text-on-primary text-label-md">+ Report Lost Item</button>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+          <div class="bg-light-surface border border-border rounded-xl p-lg space-y-sm">
+            <div class="flex items-center justify-between">
+              ${statusBadge('Found', 'success')}
+              <span class="text-body-sm text-text-muted">Nov 22, 2026</span>
+            </div>
+            <h3 class="text-title-lg text-text-primary">Blue HP Laptop Charger</h3>
+            <p class="text-body-sm text-text-muted">Location: Central Library · 2nd Floor</p>
+            <button type="button" onclick="showToast('Ownership claim submitted to Student Desk.')" class="w-full py-xs rounded-lg border border-primary text-primary text-label-md hover:bg-primary-subtle">Submit Claim</button>
+          </div>
+          <div class="bg-light-surface border border-border rounded-xl p-lg space-y-sm">
+            <div class="flex items-center justify-between">
+              ${statusBadge('Lost', 'error')}
+              <span class="text-body-sm text-text-muted">Nov 21, 2026</span>
+            </div>
+            <h3 class="text-title-lg text-text-primary">Student ID Card (4GM23EC019)</h3>
+            <p class="text-body-sm text-text-muted">Location: Main Cafeteria</p>
+            <button type="button" onclick="showToast('Found report logged.')" class="w-full py-xs rounded-lg border border-border text-text-primary text-label-md hover:bg-light-background">I Found This</button>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderStudentServices() {
+      return `
+        <div>
+          <h2 class="font-headline text-headline-lg text-text-primary">Service Requests</h2>
+          <p class="text-body-md text-text-muted">Submit facility maintenance requests and track resolution.</p>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-lg">
+          <form onsubmit="event.preventDefault(); showToast('Service request #SR-415 submitted!')" class="bg-light-surface border border-border rounded-xl p-lg space-y-md">
+            <h3 class="text-title-lg text-text-primary">New Request</h3>
+            <div>
+              <label class="block text-label-md text-text-secondary mb-xxs">Category</label>
+              <select class="w-full rounded-lg border border-border text-body-md">
+                <option>IT &amp; Wi-Fi Support</option>
+                <option>Classroom / Lab Equipment</option>
+                <option>Hostel Maintenance</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-label-md text-text-secondary mb-xxs">Location</label>
+              <input type="text" placeholder="e.g., Block B, Room 204" class="w-full rounded-lg border border-border text-body-md" />
+            </div>
+            <div>
+              <label class="block text-label-md text-text-secondary mb-xxs">Description</label>
+              <textarea rows="3" placeholder="Describe the issue..." class="w-full rounded-lg border border-border text-body-md"></textarea>
+            </div>
+            <button type="submit" class="px-md py-xs rounded-lg bg-primary text-on-primary text-label-md">Submit Service Request</button>
+          </form>
+
+          <div class="bg-light-surface border border-border rounded-xl p-lg space-y-sm">
+            <h3 class="text-title-lg text-text-primary">My Request History</h3>
+            <div class="p-md rounded-lg bg-light-background border border-border-light flex items-center justify-between">
+              <div>
+                <div class="text-label-md text-text-primary">Hostel Wi-Fi Slow Speed</div>
+                <div class="text-body-sm text-text-muted">#SR-398 · Submitted Nov 19</div>
+              </div>
+              ${statusBadge('In Progress', 'warning')}
+            </div>
+            <div class="p-md rounded-lg bg-light-background border border-border-light flex items-center justify-between">
+              <div>
+                <div class="text-label-md text-text-primary">Lab 3 Keyboard Replacement</div>
+                <div class="text-body-sm text-text-muted">#SR-372 · Submitted Nov 12</div>
+              </div>
+              ${statusBadge('Resolved', 'success')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderStudentEvents() {
+      return `
+        <div>
+          <h2 class="font-headline text-headline-lg text-text-primary">Campus Events</h2>
+          <p class="text-body-md text-text-muted">Explore upcoming workshops, symposiums, and campus activities.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+          ${studentEvents.map((ev, idx) => `
+            <div class="bg-light-surface border border-border rounded-xl p-lg flex flex-col justify-between gap-md">
+              <div>
+                <span class="text-body-sm text-primary font-medium">${ev.date}</span>
+                <h3 class="text-title-lg text-text-primary mt-xxs">${ev.title}</h3>
+                <p class="text-body-sm text-text-muted mt-xxs">${ev.venue}</p>
+                <p class="text-body-md text-text-secondary mt-sm">${ev.desc}</p>
+              </div>
+              <button type="button" onclick="toggleEventReg(${idx})"
+                class="w-full py-xs rounded-lg text-label-md ${ev.registered ? 'bg-success-subtle text-success border border-success-border' : 'bg-primary text-on-primary hover:bg-primary-hover'}">
+                ${ev.registered ? 'Registered ✓' : 'Register Now'}
+              </button>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function toggleEventReg(idx) {
+      studentEvents[idx].registered = !studentEvents[idx].registered;
+      showToast(studentEvents[idx].registered ? 'Registered for event!' : 'Registration cancelled.');
+      renderMainSection();
+    }
+
+    // ----------------- SHARED VIEWS -----------------
+    function renderWeeklyTimetable(title) {
+      return `
+        <div>
+          <h2 class="font-headline text-headline-lg text-text-primary">${title}</h2>
+          <p class="text-body-md text-text-muted">GM University · Sem III · Section CS2B · Room C-214 · Class Coordinator: Ms. Latha K B</p>
+        </div>
+        <div class="bg-light-surface border border-border rounded-xl overflow-x-auto">
+          <table class="w-full text-left border-collapse min-w-[960px]">
+            <thead class="bg-light-background border-b border-border text-label-sm text-text-muted uppercase">
+              <tr>
+                <th class="px-sm py-sm">Day</th>
+                <th class="px-sm py-sm">8:00–8:50</th>
+                <th class="px-sm py-sm">8:50–9:40</th>
+                <th class="px-sm py-sm">9:40–10:10</th>
+                <th class="px-sm py-sm">10:10–11:00</th>
+                <th class="px-sm py-sm">11:00–11:50</th>
+                <th class="px-sm py-sm">11:50–12:40</th>
+                <th class="px-sm py-sm">12:40–1:40</th>
+                <th class="px-sm py-sm">1:40–2:30</th>
+                <th class="px-sm py-sm">2:30–3:20</th>
+                <th class="px-sm py-sm">3:20–4:10</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border-light text-body-sm text-center">
+              <tr>
+                <td class="px-sm py-sm font-semibold text-text-primary text-left">MON</td>
+                <td colspan="2" class="px-sm py-sm bg-info-subtle/40 font-medium">OOPS Lab-B2 / OS Lab-B1</td>
+                <td rowspan="5" class="px-xs py-sm bg-light-background text-text-muted text-label-sm">TEA<br>BREAK</td>
+                <td class="px-sm py-sm">DSC(L)</td>
+                <td class="px-sm py-sm">COA(L)</td>
+                <td class="px-sm py-sm text-text-muted">Library Visit</td>
+                <td rowspan="5" class="px-xs py-sm bg-light-background text-text-muted text-label-sm">LUNCH<br>BREAK</td>
+                <td colspan="2" class="px-sm py-sm bg-info-subtle/40 font-medium">OOPS Lab-B1 / OS Lab-B2</td>
+                <td class="px-sm py-sm text-text-muted">Mentors Mentees</td>
+              </tr>
+              <tr>
+                <td class="px-sm py-sm font-semibold text-text-primary text-left">TUE</td>
+                <td class="px-sm py-sm">OS(L)</td>
+                <td class="px-sm py-sm">COA(L)</td>
+                <td class="px-sm py-sm">OOPS-PBL</td>
+                <td class="px-sm py-sm">DSC(L)</td>
+                <td class="px-sm py-sm">OOPS(L)</td>
+                <td colspan="2" class="px-sm py-sm">DSC(L)</td>
+                <td class="px-sm py-sm">Yoga/Gym</td>
+              </tr>
+              <tr class="bg-primary-subtle/50">
+                <td class="px-sm py-sm font-bold text-primary text-left">WED (Today)</td>
+                <td class="px-sm py-sm font-semibold text-primary">DSC(L)</td>
+                <td class="px-sm py-sm">OS-PBL</td>
+                <td class="px-sm py-sm">COA(L)</td>
+                <td class="px-sm py-sm">OOPS-PBL</td>
+                <td class="px-sm py-sm">COA-PBL</td>
+                <td class="px-sm py-sm">OOPS(T)</td>
+                <td colspan="2" class="px-sm py-sm">GMU Student Affairs Club</td>
+              </tr>
+              <tr>
+                <td class="px-sm py-sm font-semibold text-text-primary text-left">THU</td>
+                <td class="px-sm py-sm">OOPS(T)</td>
+                <td class="px-sm py-sm">OS(L)</td>
+                <td class="px-sm py-sm">COA-PBL</td>
+                <td class="px-sm py-sm">OS-PBL</td>
+                <td class="px-sm py-sm">DSC(T)</td>
+                <td colspan="3" class="px-sm py-sm">ACM Student Chapter (SIH / Falcon Bakes)</td>
+              </tr>
+              <tr>
+                <td class="px-sm py-sm font-semibold text-text-primary text-left">FRI</td>
+                <td class="px-sm py-sm">COA(L)</td>
+                <td class="px-sm py-sm">LS(L)</td>
+                <td class="px-sm py-sm">OS(L)</td>
+                <td class="px-sm py-sm">OOPS(L)</td>
+                <td class="px-sm py-sm text-text-muted">Library Visit</td>
+                <td colspan="3" class="px-sm py-sm">Yoga / Sports / Club Activity</td>
+              </tr>
+              <tr>
+                <td class="px-sm py-sm font-semibold text-text-primary text-left">SAT</td>
+                <td colspan="6" class="px-sm py-sm bg-primary-subtle/40 font-medium text-primary">TC — Technical Skills (Ms. Sanjana A T)</td>
+                <td colspan="4" class="px-sm py-sm text-text-muted">Half-Day Schedule</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    function renderResourceBooking(title) {
+      return `
+        <div>
+          <h2 class="font-headline text-headline-lg text-text-primary">${title}</h2>
+          <p class="text-body-md text-text-muted">Reserve eligible classrooms, laboratories, and seminar halls.</p>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-lg">
+          <form onsubmit="event.preventDefault(); showToast('Resource booking request submitted!')" class="bg-light-surface border border-border rounded-xl p-lg space-y-md">
+            <h3 class="text-title-lg text-text-primary">Reserve a Resource</h3>
+            <div>
+              <label class="block text-label-md text-text-secondary mb-xxs">Resource</label>
+              <select class="w-full rounded-lg border border-border text-body-md">
+                <option>Seminar Hall B (Capacity: 120)</option>
+                <option>Computing Lab 2 (60 Workstations)</option>
+                <option>Classroom 204 (Projector + Audio)</option>
+              </select>
+            </div>
+            <div class="grid grid-cols-2 gap-sm">
+              <div>
+                <label class="block text-label-md text-text-secondary mb-xxs">Date</label>
+                <input type="date" value="2026-11-26" class="w-full rounded-lg border border-border text-body-md" />
+              </div>
+              <div>
+                <label class="block text-label-md text-text-secondary mb-xxs">Time Slot</label>
+                <input type="text" value="02:00 PM - 04:00 PM" class="w-full rounded-lg border border-border text-body-md" />
+              </div>
+            </div>
+            <button type="submit" class="px-md py-xs rounded-lg bg-primary text-on-primary text-label-md">Submit Booking</button>
+          </form>
+          <div class="bg-light-surface border border-border rounded-xl p-lg space-y-sm">
+            <h3 class="text-title-lg text-text-primary">My Bookings</h3>
+            <div class="p-md rounded-lg bg-light-background border border-border-light flex items-center justify-between">
+              <div>
+                <div class="text-label-md text-text-primary">Seminar Hall B</div>
+                <div class="text-body-sm text-text-muted">Nov 25, 2026 · 02:00 PM - 04:00 PM</div>
+              </div>
+              ${statusBadge('Confirmed', 'success')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderProfileView(name, id, email, dept, roleLine, restrictionNote) {
+      return `
+        <div class="bg-light-surface border border-border rounded-xl p-xl max-w-2xl space-y-lg">
+          <div class="flex items-center gap-md">
+            <div class="w-14 h-14 rounded-full bg-primary text-on-primary flex items-center justify-center text-headline-md font-bold">
+              ${name.split(' ').map(p => p[0]).slice(0, 2).join('')}
+            </div>
+            <div>
+              <h2 class="font-headline text-headline-md text-text-primary">${name}</h2>
+              <p class="text-body-md text-text-muted">${roleLine} · ${id}</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-md pt-md border-t border-border-light">
+            <div><div class="text-label-sm text-text-muted uppercase">Email</div><div class="text-body-md text-text-primary">${email}</div></div>
+            <div><div class="text-label-sm text-text-muted uppercase">Department</div><div class="text-body-md text-text-primary">${dept}</div></div>
+          </div>
+          <div class="p-md rounded-lg bg-info-subtle border border-info-border text-info text-body-sm">
+            ${restrictionNote}
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================
+    // MODALS & HELPERS
+    // =========================================================
+    function openModal(html) {
+      document.getElementById('modal-container').innerHTML = html;
+      document.getElementById('modal-backdrop').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('modal-backdrop').classList.add('hidden');
+    }
+
+    function openAddUserModal() {
+      openModal(`
+        <div class="flex items-center justify-between mb-md">
+          <h3 class="font-headline text-headline-sm text-text-primary">Add New Campus User</h3>
+          <button type="button" onclick="closeModal()" class="text-text-muted hover:text-text-primary"><span class="material-symbols-outlined">close</span></button>
+        </div>
+        <form onsubmit="event.preventDefault(); closeModal(); showToast('New user account created.');" class="space-y-md">
+          <div><label class="block text-label-md text-text-secondary mb-xxs">Full Name</label><input required type="text" placeholder="e.g., Meera Kulkarni" class="w-full rounded-lg border border-border text-body-md" /></div>
+          <div class="grid grid-cols-2 gap-sm">
+            <div><label class="block text-label-md text-text-secondary mb-xxs">Role</label><select class="w-full rounded-lg border border-border text-body-md"><option>Student</option><option>Faculty</option><option>Staff</option><option>Admin</option></select></div>
+            <div><label class="block text-label-md text-text-secondary mb-xxs">USN / Employee ID</label><input required type="text" placeholder="4GM23CS045" class="w-full rounded-lg border border-border text-body-md" /></div>
+          </div>
+          <div><label class="block text-label-md text-text-secondary mb-xxs">Email Address</label><input required type="email" placeholder="user@gmuniversity.edu" class="w-full rounded-lg border border-border text-body-md" /></div>
+          <div class="flex justify-end gap-sm pt-sm">
+            <button type="button" onclick="closeModal()" class="px-md py-xs rounded-lg border border-border text-label-md">Cancel</button>
+            <button type="submit" class="px-md py-xs rounded-lg bg-primary text-on-primary text-label-md">Create User</button>
+          </div>
+        </form>
+      `);
+    }
+
+    function openCreateAssignmentModal() {
+      openModal(`
+        <div class="flex items-center justify-between mb-md">
+          <h3 class="font-headline text-headline-sm text-text-primary">Create Assignment</h3>
+          <button type="button" onclick="closeModal()" class="text-text-muted hover:text-text-primary"><span class="material-symbols-outlined">close</span></button>
+        </div>
+        <form onsubmit="event.preventDefault(); closeModal(); showToast('Assignment published to students.');" class="space-y-md">
+          <div><label class="block text-label-md text-text-secondary mb-xxs">Title</label><input required type="text" placeholder="e.g., Dynamic Programming Lab" class="w-full rounded-lg border border-border text-body-md" /></div>
+          <div><label class="block text-label-md text-text-secondary mb-xxs">Course</label><select class="w-full rounded-lg border border-border text-body-md"><option>CS301 · Data Structures</option><option>CS304 · Operating Systems</option></select></div>
+          <div><label class="block text-label-md text-text-secondary mb-xxs">Due Date</label><input required type="date" value="2026-12-05" class="w-full rounded-lg border border-border text-body-md" /></div>
+          <div class="flex justify-end gap-sm pt-sm">
+            <button type="button" onclick="closeModal()" class="px-md py-xs rounded-lg border border-border text-label-md">Cancel</button>
+            <button type="submit" class="px-md py-xs rounded-lg bg-primary text-on-primary text-label-md">Publish Assignment</button>
+          </div>
+        </form>
+      `);
+    }
+
+    function openReportLostModal() {
+      openModal(`
+        <div class="flex items-center justify-between mb-md">
+          <h3 class="font-headline text-headline-sm text-text-primary">Report Lost or Found Item</h3>
+          <button type="button" onclick="closeModal()" class="text-text-muted hover:text-text-primary"><span class="material-symbols-outlined">close</span></button>
+        </div>
+        <form onsubmit="event.preventDefault(); closeModal(); showToast('Lost & Found report published.');" class="space-y-md">
+          <div><label class="block text-label-md text-text-secondary mb-xxs">Item Name</label><input required type="text" placeholder="e.g., Black Scientific Calculator" class="w-full rounded-lg border border-border text-body-md" /></div>
+          <div><label class="block text-label-md text-text-secondary mb-xxs">Campus Location</label><input required type="text" placeholder="e.g., Room 301" class="w-full rounded-lg border border-border text-body-md" /></div>
+          <div class="flex justify-end gap-sm pt-sm">
+            <button type="button" onclick="closeModal()" class="px-md py-xs rounded-lg border border-border text-label-md">Cancel</button>
+            <button type="submit" class="px-md py-xs rounded-lg bg-primary text-on-primary text-label-md">Submit Report</button>
+          </div>
+        </form>
+      `);
+    }
+
+    function statCard(label, value, sub, icon) {
+      return `
+        <div class="bg-light-surface border border-border rounded-xl p-lg flex items-start justify-between liquid-card-lift">
+          <div>
+            <div class="text-label-sm text-text-muted uppercase tracking-wider">${label}</div>
+            <div class="font-headline text-headline-lg text-text-primary tabular-nums mt-xs">${value}</div>
+            <div class="text-body-sm text-text-muted mt-xxs">${sub}</div>
+          </div>
+          <div class="w-10 h-10 rounded-lg bg-primary-subtle text-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined">${icon}</span>
+          </div>
+        </div>
+      `;
+    }
+
+    function progressRow(label, pct) {
+      return `
+        <div>
+          <div class="flex items-center justify-between text-body-sm mb-xxs">
+            <span class="text-text-secondary font-medium">${label}</span>
+            <span class="text-text-primary font-semibold tabular-nums">${pct}%</span>
+          </div>
+          <div class="w-full h-2 rounded-full bg-light-background border border-border-light overflow-hidden">
+            <div class="h-full bg-primary rounded-full" style="width:${pct}%"></div>
+          </div>
+        </div>
+      `;
+    }
+
+    function statusBadge(text, variant) {
+      const map = {
+        success: 'bg-success-subtle text-success border-success-border',
+        warning: 'bg-warning-subtle text-warning border-warning-border',
+        error: 'bg-error-subtle text-error border-error-border',
+        info: 'bg-info-subtle text-info border-info-border',
+        completed: 'bg-[#0047AB]/30 text-[#93C5FD] border-[#0047AB]',
+        ongoing: 'bg-sky-500/20 text-sky-300 border-sky-400/60',
+        upcoming: 'bg-[#800020]/35 text-rose-300 border-[#9F1239]',
+        scheduled: 'bg-violet-500/20 text-violet-200 border-violet-400/55'
+      };
+      const cls = map[variant] || map.info;
+      return `<span class="inline-flex items-center px-xs py-xxs rounded-full text-label-sm border ${cls}">${text}</span>`;
+    }
+
+    function scheduleRow(time, subject, meta, badgeText, variant) {
+      return `
+        <div class="p-sm rounded-lg bg-light-background border border-border-light flex items-center justify-between gap-sm">
+          <div class="flex items-center gap-sm min-w-0">
+            <span class="text-label-md text-primary tabular-nums shrink-0">${time}</span>
+            <div class="min-w-0">
+              <div class="text-label-md text-text-primary truncate">${subject}</div>
+              <div class="text-body-sm text-text-muted truncate">${meta}</div>
+            </div>
+          </div>
+          ${statusBadge(badgeText, variant)}
+        </div>
+      `;
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('app-toast');
+      document.getElementById('app-toast-msg').textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => toast.classList.add('hidden'), 3000);
+    }
+
+    // Interactive 3D tilt for every card
+    (function initCard3DTilt() {
+      const mainEl = document.getElementById('portal-main');
+      if (!mainEl) return;
+      let activeCard = null;
+
+      mainEl.addEventListener('mousemove', (e) => {
+        const card = e.target.closest('.bg-light-surface');
+        if (!card) {
+          if (activeCard) {
+            activeCard.style.transform = '';
+            activeCard = null;
+          }
+          return;
+        }
+        if (activeCard && activeCard !== card) {
+          activeCard.style.transform = '';
+        }
+        activeCard = card;
+        const rect = card.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        const rotateX = (-y * 4).toFixed(2);
+        const rotateY = (x * 4).toFixed(2);
+        card.style.transform = `perspective(900px) translateY(-4px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+      });
+
+      mainEl.addEventListener('mouseleave', () => {
+        if (activeCard) {
+          activeCard.style.transform = '';
+          activeCard = null;
+        }
+      });
+    })();
+
+    // Interactive cursor-reactive liquid flow in background
+    (function initLiquidCursorFlow() {
+      const layer = document.getElementById('liquid-cursor-flow');
+      if (!layer) return;
+      let targetX = 58, targetY = 42;
+      let curX = 58, curY = 42;
+      let trailX = 44, trailY = 58;
+
+      window.addEventListener('mousemove', (e) => {
+        targetX = (e.clientX / window.innerWidth) * 100;
+        targetY = (e.clientY / window.innerHeight) * 100;
+      }, { passive: true });
+
+      function tick() {
+        curX += (targetX - curX) * 0.08;
+        curY += (targetY - curY) * 0.08;
+        trailX += (curX - trailX) * 0.035;
+        trailY += (curY - trailY) * 0.035;
+        layer.style.setProperty('--mx', curX.toFixed(2) + '%');
+        layer.style.setProperty('--my', curY.toFixed(2) + '%');
+        layer.style.setProperty('--mx2', (100 - trailX).toFixed(2) + '%');
+        layer.style.setProperty('--my2', (100 - trailY).toFixed(2) + '%');
+        requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    })();
+
+    openPortal('student');
+  </script>
+
+
+</body></html>
